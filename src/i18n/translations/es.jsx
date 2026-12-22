@@ -13,6 +13,7 @@ const spanishTranslations = {
     login: "Iniciar sesión",
     cta: "Descargar la app",
     openMenu: "Abrir menú",
+    closeMenu: "Cerrar menú",
   },
 
   store: {

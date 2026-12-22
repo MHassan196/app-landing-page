@@ -13,6 +13,7 @@ const englishTranslations = {
     login: "Log in",
     cta: "Get the app",
     openMenu: "Open menu",
+    closeMenu: "Close menu",
   },
 
   store: {
