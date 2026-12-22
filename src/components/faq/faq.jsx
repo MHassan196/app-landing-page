@@ -1,122 +1,65 @@
-import React, { useState } from "react";
-import { motion } from "framer-motion";
+import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import { assetIcons } from "../../constants/assets";
-import { fontSizes } from "../../theme/font-sizes";
-import spacings from "../../theme/spacings";
-import { useTheme } from "../../providers/theme-provider";
-import useWindowSize from "../../hooks/use-window-size";
+import { urls } from "../../constants/urls";
+import { cx } from "../shared/cx";
+import { Icon } from "../shared/icons";
+import Reveal from "../shared/reveal";
+import "./faq.css";
 
-const Faq = () => {
+export default function Faq() {
   const { t } = useTranslation();
-
-  const { colors } = useTheme();
-  const [openIndex, setOpenIndex] = useState(null);
-
-  const toggleAccordion = (index) => {
-    setOpenIndex(openIndex === index ? null : index);
-  };
-
-  const { width } = useWindowSize();
-
-  const isTablet = width < 1024;
-
-  const paddingLeftRight = isTablet
-    ? spacings.leftRightSpacingMobile
-    : spacings.leftRightSpacing;
-  const paddingTopBottom = isTablet
-    ? spacings.topBottomSpacingMobile
-    : spacings.topBottomSpacing;
+  const items = t("faq.items", { returnObjects: true });
+  const [openIndex, setOpenIndex] = useState(0);
 
   return (
-    <div
-      className="flex flex-col gap-8"
-      style={{
-        padding: `0px ${paddingLeftRight}px ${paddingTopBottom}px ${paddingLeftRight}px`,
-        backgroundColor: colors.background,
-      }}
-      id="faq"
-    >
-      <h3
-        style={{
-          fontSize: fontSizes.heading1,
-          color: colors.textColor,
-        }}
-        className="text-center font-bold"
-      >
-        {t("faq.sectionTitle")}
-      </h3>
-
-      <div className="w-full max-w-full mx-auto flex flex-col gap-4">
-        {t("faq.items", { returnObjects: true }).map((item, index) => (
-          <motion.div
-            key={index}
-            whileInView={{ opacity: 1, y: 0 }}
-            initial={{ opacity: 0, y: 20 }}
-            transition={{
-              duration: 0.5,
-              ease: "easeInOut",
-              delay: index * 0.1,
-            }}
-            viewport={{ once: true, amount: 0.3 }}
-          >
-            <motion.button
-              onClick={() => toggleAccordion(index)}
-              className="w-full flex justify-between items-center gap-6 transition-colors duration-300 p-5 rounded-xl"
-              aria-expanded={openIndex === index}
-              style={{
-                backgroundColor: colors.heroBg,
-              }}
-              whileHover={{ scale: 1.02 }}
-            >
-              <span
-                className="text-left font-semibold"
-                style={{
-                  fontSize: fontSizes.body,
-                  color: colors.textColor,
-                }}
-              >
-                {item.title}
-              </span>
-
-              <motion.img
-                src={assetIcons.chevDown}
-                alt=""
-                className={`transition-transform duration-300 w-4 ${
-                  openIndex === index ? "rotate-180" : ""
-                }`}
-                animate={{ rotate: openIndex === index ? 180 : 0 }}
-                transition={{ duration: 0.3 }}
-              />
-            </motion.button>
-
-            <motion.div
-              initial={false}
-              animate={{ height: openIndex === index ? "auto" : 0 }}
-              transition={{ duration: 0.3, ease: "easeInOut" }}
-              style={{
-                overflow: "hidden",
-              }}
-            >
-              <motion.div
-                className="p-4"
-                style={{
-                  fontSize: fontSizes.body,
-                  color: colors.textColor,
-                  backgroundColor: colors.background,
-                }}
-                initial={{ opacity: 0 }}
-                animate={{ opacity: openIndex === index ? 1 : 0 }}
-                transition={{ duration: 0.3 }}
-              >
-                {item.content}
-              </motion.div>
-            </motion.div>
-          </motion.div>
-        ))}
+    <section className="section" id="faq" style={{ paddingTop: 0 }}>
+      <div className="wrap faq">
+        <Reveal index={0}>
+          <span className="label">
+            <Icon name="i-chat" />
+            {t("faq.label")}
+          </span>
+          <h2>{t("faq.title")}</h2>
+          <div className="help">
+            <span className="ic">
+              <Icon name="i-chat" />
+            </span>
+            <div>
+              <b>{t("faq.helpTitle")}</b>
+              <span>{t("faq.helpBody")}</span>
+              <br />
+              <a href={urls.support}>
+                {t("faq.helpLink")} <Icon name="i-arrow" />
+              </a>
+            </div>
+          </div>
+        </Reveal>
+        <Reveal index={1}>
+          {items.map((item, i) => {
+            const isOpen = i === openIndex;
+            return (
+              <div className={cx("qa", isOpen && "open")} key={item.q}>
+                <button
+                  id={`faq-q-${i}`}
+                  aria-expanded={isOpen}
+                  aria-controls={`faq-a-${i}`}
+                  onClick={() => setOpenIndex(isOpen ? -1 : i)}
+                >
+                  {item.q}
+                  <svg className="i chev" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </button>
+                <div className="body" id={`faq-a-${i}`} role="region" aria-labelledby={`faq-q-${i}`}>
+                  <div>
+                    <p>{item.a}</p>
+                  </div>
+                </div>
+              </div>
+            );
+          })}
+        </Reveal>
       </div>
-    </div>
+    </section>
   );
-};
-
-export default Faq;
+}

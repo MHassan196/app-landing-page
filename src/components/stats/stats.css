@@ -1,0 +1,15 @@
+.stats-band { background: var(--bg-2); padding: 72px 0 0; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); }
+.stat { padding: 8px 32px; border-left: 1px solid var(--line); }
+.stat:first-child { border-left: 0; padding-left: 0; }
+.stat .ic { width: 40px; height: 40px; border-radius: 11px; background: #fff; border: 1px solid var(--line); display: grid; place-items: center; color: var(--coral); margin-bottom: 18px; }
+.stat .n { font-size: 44px; font-weight: 700; letter-spacing: -0.04em; }
+.stat .l { color: var(--ink-2); margin-top: 4px; font-size: 15px; }
+
+@media (max-width: 860px) {
+  .stats-band { padding-top: 56px; }
+  .stats { grid-template-columns: 1fr 1fr; row-gap: 40px; }
+  .stat { padding: 0 0 0 20px; }
+  .stat:nth-child(odd) { border-left: 0; padding-left: 0; }
+  .stat .n { font-size: 36px; }
+}

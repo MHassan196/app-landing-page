@@ -1,0 +1,25 @@
+.faq { display: grid; grid-template-columns: 1fr 1.4fr; gap: 80px; }
+.help { margin-top: 36px; border-radius: 20px; border: 1px solid var(--line); padding: 24px; display: flex; gap: 16px; align-items: flex-start; }
+.help .ic { width: 44px; height: 44px; border-radius: 12px; background: var(--coral-tint); color: var(--coral); display: grid; place-items: center; flex: none; }
+.help b { display: block; font-size: 16px; }
+.help span { color: var(--ink-2); font-size: 15px; line-height: 1.5; }
+.help a { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; font-weight: 500; font-size: 15px; }
+.help a .i { width: 16px; height: 16px; transition: transform .3s var(--ease); }
+.help a:hover .i { transform: translateX(3px); }
+.qa { border-bottom: 1px solid var(--line); }
+.qa button { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 26px 0; background: none; border: 0; font-size: 18px; font-weight: 500; text-align: left; color: var(--ink); cursor: pointer; }
+.qa .chev { width: 20px; height: 20px; transition: transform .5s var(--ease); color: var(--ink-3); }
+.qa.open .chev { transform: rotate(180deg); color: var(--ink); }
+.qa .body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .5s var(--ease); }
+.qa.open .body { grid-template-rows: 1fr; }
+.qa .body > div { overflow: hidden; }
+.qa .body p { color: var(--ink-2); line-height: 1.65; padding-bottom: 26px; max-width: 60ch; }
+
+@media (max-width: 1080px) {
+  .faq { gap: 48px; }
+}
+
+@media (max-width: 860px) {
+  .faq { grid-template-columns: 1fr; }
+  .qa button { font-size: 16px; padding: 20px 0; }
+}

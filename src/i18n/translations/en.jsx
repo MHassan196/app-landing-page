@@ -1,107 +1,233 @@
-//GLOBAL ENGLISH
+// ENGLISH
+// Headlines, stats labels, reviews and the live payment feed are placeholder
+// copy that hasn't been confirmed yet. Edit them here (and in es.jsx).
 
 const englishTranslations = {
-  navbar: {
-    navItems: {
-      about: "About Us",
-      features: "Features",
-      faq: "FAQs",
-    },
-    ctaButton: "Get The App",
-  },
-  mainHeading: "Manage Your Business",
-  coloredMainHeading: "Finances Easily",
-  heroPara:
-    "Take control of your business expenses, track income, and optimize your financial health with our simple yet powerful mobile app. Perfect for small business owners, freelancers, and entrepreneurs looking to streamline financial management",
-  download: "Download on the",
-  appleStore: "Apple Store",
-  playStore: "Google Play",
-  rating: "5 star rating from over 3k+ users",
-  feature1Head1: "Your ",
-  feature1Head2: "Fast-Track ",
-  feature1Head3: "To Financial ",
-  feature1Head4: "Success",
-  feature1Para:
-    "FinFast is designed to simplify financial management for small businesses and freelancers. With real-time expense tracking, automated invoicing, and smart budgeting tools, we help you manage your finances quickly and easily—so you can focus on growing your business.",
-  feature2Head1: "Payments Simplified In ",
-  feature2Head2: "Just A Few Clicks ",
-  feature2Para:
-    "FinFast is designed to simplify financial management for small businesses and freelancers. With real-time expense tracking, automated invoicing, and smart budgeting tools, we help you manage your finances quickly and easily—so you can focus on growing your business.",
-  feature3Head1: "Profit ",
-  feature3Head2: "Smarter With ",
-  feature3Head3: "AI-Driven Insights ",
-  feature3Para:
-    "FinFast is designed to simplify financial management for small businesses and freelancers. With real-time expense tracking, automated invoicing, and smart budgeting tools, we help you manage your finances quickly and easily—so you can focus on growing your business.",
-  easyFinance: "Easy Finance Solutions",
-  cardsTitle: "Cards",
-  cardsDescription: "Get any number of international bank cards",
-  insightsTitle: "Insights",
-  insightsDescription: "View not only history but forecasted insights",
-  withdrawTitle: "Withdraw",
-  withdrawDescription: "Withdraw money easily to any source with low charges",
-  paymentsTitle: "Payments",
-  paymentsDescription: "Make payments easily using the wallet app",
-  easyFinance: "Finances Just Got Easier",
+  brand: "FinFast",
 
-  faq: {
-    sectionTitle: "Frequently Asked Questions",
-    items: [
+  nav: {
+    features: "Features",
+    toolkit: "Toolkit",
+    platform: "Platform",
+    faq: "FAQ",
+    login: "Log in",
+    cta: "Get the app",
+    openMenu: "Open menu",
+  },
+
+  store: {
+    appleSmall: "Download on the",
+    apple: "App Store",
+    googleSmall: "Get it on",
+    google: "Google Play",
+  },
+
+  hero: {
+    badgeTag: "New",
+    badge: "AI cash forecasts are here",
+    title: "Manage your business finances",
+    titleMark: "with ease",
+    sub: "Track expenses, send invoices and see where your money is going. One simple app for freelancers and small businesses.",
+    rating: "4.9 rating from 3,000+ owners",
+    security: "Bank-grade security",
+    encryption: "256-bit encryption",
+    phoneAlt: "FinFast app on a phone",
+    balance: "Total balance",
+    balanceDelta: "12.4% this month",
+    budget: "Monthly budget",
+    budgetUsed: "62% used",
+    paymentFrom: "Adom Studio",
+    paymentReceived: "Payment received",
+    invoice: "Invoice #0482",
+    invoiceDue: "Due today",
+    paid: "Paid",
+  },
+
+  stats: {
+    businesses: "Businesses use FinFast",
+    rating: "Average app store rating",
+    processed: "Processed every month",
+    currencies: "Supported currencies",
+  },
+
+  features: {
+    label: "Features",
+    title: "Your fast-track to financial success",
+    sub: "FinFast replaces the spreadsheet, the invoice template and the guesswork with one clear view of your money.",
+    steps: [
       {
-        title: "What is Lorem Ipsum?",
-        content:
-          "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        kicker: "Step 01 · Tracking",
+        title: "Every expense, sorted automatically",
+        body: "Each expense goes into the right category the moment it happens, so your books are always up to date.",
+        points: ["Real-time expense tracking", "Receipts captured with your camera"],
+        caption: "Live expense sync",
       },
       {
-        title: "What is Lorem Ipsum?",
-        content:
-          "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        kicker: "Step 02 · Payments",
+        title: "Payments simplified in a few clicks",
+        body: "Send invoices that remind clients for you. Get paid by card, bank transfer or link, and see the status change live.",
+        points: ["Automated invoicing and reminders", "Instant payment notifications"],
+        caption: "Invoice paid · just now",
       },
       {
-        title: "What is Lorem Ipsum?",
-        content:
-          "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-      },
-      {
-        title: "What is Lorem Ipsum?",
-        content:
-          "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        kicker: "Step 03 · Insights",
+        title: "Profit smarter with AI insights",
+        body: "FinFast studies your history and forecasts the next 90 days, so you see a slow month weeks before it arrives.",
+        points: ["90-day cash forecast", "Alerts for unusual spending"],
+        caption: "90-day forecast ready",
       },
     ],
   },
 
-  easyPlatformHead: "Platform To Make It",
-  easyPlatformHeadColored: "Easier",
-  easyPlatformHeadRemain: "For Users",
-  easyPlatformDescription:
-    "Simplify payments with FinFast’s seamless platform. Request money easily by sending a secure payment link or integrating directly with your online store, giving your customers flexible and fast ways to pay",
-  easyBox1Head: "Checkout",
-  easyBox1Para: "Accept payments by sending a link",
-  easyBox2Head: "Integration",
-  easyBox2Para: "Accept payments by store integrations",
-  ctaHead: "Ready To Get Started?",
-  ctaPara: "Get the free Finfast app. Available on both iOS and Android",
+  toolkit: {
+    label: "Toolkit",
+    title: "Finances just got easier",
+    sub: "Four tools that cover how money comes in, goes out and moves between accounts.",
+    cards: {
+      title: "Cards",
+      body: "Issue international cards for you and your team, with spending limits you control.",
+    },
+    insights: {
+      title: "Insights",
+      body: "Your history, plus a forecast of what comes next.",
+      may: "May",
+      today: "Today",
+      forecast: "Forecast",
+    },
+    withdraw: {
+      title: "Withdraw",
+      body: "Move money to any bank or wallet with low fees.",
+      amountLabel: "Withdrawing",
+      from: "Wallet",
+      fee: "0.5% fee · arrives in minutes",
+      to: "Bank",
+    },
+    payments: {
+      title: "Payments",
+      body: "Pay suppliers and get paid by clients from the same wallet.",
+      rows: [
+        { name: "Maya Rivera", note: "Design retainer", amount: "+$1,200" },
+        { name: "Northwind Supply", note: "Office equipment", amount: "−$340" },
+        { name: "Omar Haddad", note: "Invoice #0479", amount: "+$860" },
+      ],
+    },
+  },
 
-  footerText:
-    "Take control of your business expenses, track income, and optimize your financial health with our simple yet powerful mobile app",
-  // Footer Links Section
-  aboutFooter: "About",
-  aboutUsF: "About Us",
-  featuresF: "Features",
-  faqF: "FAQ",
+  platform: {
+    label: "Platform",
+    title: "A platform that makes payments easier for everyone",
+    sub: "Request money with a secure link, or connect your online store. Your customers get flexible ways to pay, and you get paid faster.",
+    steps: ["Create link", "Customer pays", "Money arrives"],
+    tabs: { link: "Checkout link", store: "Store integration" },
+    demo: {
+      link: { url: "pay.finfast.com/r/adom-560", who: "Adom Studio" },
+      store: { url: "yourstore.com/checkout · FinFast Pay", who: "Online order #2291" },
+    },
+    request: "Payment request · #PR-2291",
+    amount: "Amount",
+    methods: "Methods",
+    waiting: "Waiting for payment",
+    paid: "Paid · $560.00",
+    secure: "Encrypted end to end",
+  },
 
-  company: "Company",
-  ourTeam: "Our Team",
-  partnerProgram: "Partner Program",
-  careers: "Careers",
-  blog: "Blog",
+  testimonials: {
+    label: "Customers",
+    title: "Trusted by small businesses",
+    verified: "Verified",
+    items: [
+      {
+        quote: "Bookkeeping used to take me a full weekend every month. Now it takes ten minutes on a Friday.",
+        name: "Maya Rivera",
+        role: "Studio owner",
+      },
+      {
+        quote: "Payment links changed how fast my clients pay. Most invoices clear on the same day.",
+        name: "Daniel Kim",
+        role: "Freelance designer",
+      },
+      {
+        quote: "The forecast showed me a slow month six weeks early. I had time to plan for it.",
+        name: "Priya Shah",
+        role: "Café founder",
+      },
+    ],
+  },
 
-  contactUs: "Contact Us",
-  address: "4140 Parker Rd Allentown",
-  location: "New Mexico 31143",
-  phone: "(480) 555-0103",
-  email: "support@finfast.com",
-  copyRightLine: "Copyright © 2024 Finfast | Powered By ",
-  poweredBy: "DIJINX",
+  faq: {
+    label: "FAQ",
+    title: "Frequently asked questions",
+    helpTitle: "Still have questions?",
+    helpBody: "Our team replies within a few hours, seven days a week.",
+    helpLink: "Contact support",
+    items: [
+      {
+        q: "Is FinFast free to use?",
+        a: "Yes. The core app is free with no monthly fee. You pay a small fee only when you withdraw to an external account.",
+      },
+      {
+        q: "How secure is my data?",
+        a: "Your data is encrypted in transit and at rest, and every login is protected by biometric or two-factor checks.",
+      },
+      {
+        q: "Can I connect my online store?",
+        a: "Yes. FinFast connects to the most common store platforms, so orders and payouts sync automatically.",
+      },
+      {
+        q: "Which currencies are supported?",
+        a: "You can hold, send and receive money in more than 40 currencies at live exchange rates.",
+      },
+    ],
+  },
+
+  cta: {
+    title: "Ready to get started?",
+    sub: "Get the free FinFast app. Available on both iOS and Android.",
+    qrLine1: "Scan with your phone",
+    qrLine2: "camera to download",
+  },
+
+  footer: {
+    label: "Global by default",
+    title: "Money moves with FinFast, all around the world",
+    sub: "Send and receive in 40+ currencies. These are payments happening on FinFast right now.",
+    feedNote: "Business payment · just now",
+    settled: "Settled",
+    cities: {
+      newYork: "New York",
+      london: "London",
+      lagos: "Lagos",
+      dubai: "Dubai",
+      karachi: "Karachi",
+      singapore: "Singapore",
+      tokyo: "Tokyo",
+      saoPaulo: "São Paulo",
+      sydney: "Sydney",
+      berlin: "Berlin",
+      mexicoCity: "Mexico City",
+      nairobi: "Nairobi",
+    },
+    about: "Take control of your business expenses, track income and keep your finances healthy.",
+    product: "Product",
+    productLinks: { features: "Features", cards: "Cards", links: "Payment links", insights: "AI insights" },
+    newTag: "New",
+    company: "Company",
+    companyLinks: { team: "Our team", partners: "Partner program", careers: "Careers", blog: "Blog" },
+    resources: "Resources",
+    resourceLinks: { faq: "FAQ", help: "Help center", pricing: "Pricing", security: "Security" },
+    updates: "Get product updates",
+    emailPlaceholder: "Your email",
+    subscribe: "Subscribe",
+    subscribed: "Subscribed",
+    address: "4140 Parker Rd, Allentown, NM 31143",
+    phone: "(480) 555-0103",
+    email: "support@finfast.com",
+    copyright: "© 2026 FinFast. Powered by",
+    poweredBy: "DIJINX",
+    privacy: "Privacy",
+    terms: "Terms",
+    language: "Language",
+  },
 };
 
 export default englishTranslations;

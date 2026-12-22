@@ -4,6 +4,9 @@ import "./index.css";
 import App from "./App";
 import reportWebVitals from "./reportWebVitals";
 import { ThemeProvider } from "./providers/theme-provider";
+import { applyTokens } from "./theme/tokens";
+
+applyTokens();
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
